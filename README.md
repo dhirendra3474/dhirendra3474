@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Dhirendra Pratap Singh 👋
 
-<!--
-**dhirendra3474/dhirendra3474** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### BCA Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a BCA student passionate about programming, data analysis, and technology. I'm currently learning Python and exploring data analytics tools to improve my programming and problem-solving skills.
+
+## 🚀 About Me
+
+- 🎓 Pursuing Bachelor of Computer Applications (BCA)
+- 🐍 Learning Python
+- 📊 Exploring Data Analytics
+- 📚 Practicing NumPy and Pandas
+- 💻 Building projects and improving my coding skills
+
+## 🛠️ Technologies I'm Learning
+
+- Python
+- NumPy
+- Pandas
+- Git & GitHub
+
+## 📂 My Learning Repositories
+
+- Python Learning Journey
+- Pandas Learning Journey
+
+## 🎯 Current Goal
+
+To improve my programming skills, build practical projects, and grow as a Data Analyst.
+
+## 🤝 Connect With Me
+
+- GitHub: https://github.com/dhirendra3474
+
+---
+
+⭐ Thanks for visiting my profile!
